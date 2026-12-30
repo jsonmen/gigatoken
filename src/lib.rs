@@ -2,7 +2,7 @@
 
 pub(crate) mod batch;
 pub(crate) mod bindings;
-pub(crate) mod bpe;
+mod bpe;
 pub(crate) mod bpe_train;
 pub(crate) mod input;
 pub mod pretokenize;
